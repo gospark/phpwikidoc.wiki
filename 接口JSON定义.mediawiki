@@ -1,0 +1,45 @@
+{
+   // 接口名称
+  "name"   : "用户登录",
+  //  接口描述
+  "summary": "客户端登录" ,
+  //  作者
+  "author" : "小五" ,
+ // 请求
+  "request": {
+      // 接口地址
+      "url": "/user/login",
+      // 提交方式
+      "method": "POST",
+      //  返回的类型
+      "datatype":"json"
+  },
+  // 提交参数
+  "param"  :[
+    {
+      // 字段参数
+      "field":"account" ,
+      // 字段类型
+      "type" :"string",
+      // 是否必填
+      "required":true,
+      // 默认值
+      "default":"",
+      // 其他
+      "other":"",
+      // 说明
+      "remark":"帐号"
+    }
+  ],
+  // 返回的参数
+  "callback":[
+    {
+       // 字段名
+      "field":"code",
+       // 字段类型
+      "type":"int",
+      //  说明
+      "remark":"状态码"
+    }
+  ]
+}
